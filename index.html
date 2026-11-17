@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JustStreamIt - Vidéos à la demande</title>
     <link href="style.css" rel="stylesheet">
     <script src="scripts.js" defer></script>
@@ -13,58 +14,73 @@
     <header>
 <!-- Insert Just stream it logo as banner + Videos à la demande -->
         <div class="banner">
-            <a href="https://user.oc-static.com/upload/2020/09/18/16004298163529_P5.png" class="oc-imageLink oc-imageLink--disabled">
                 <img src="https://user.oc-static.com/upload/2020/09/18/16004298163529_P5.png" alt="Logo de l'association JustStreamIt. Il y a une image stylisé d'un objectif de caméra&quot; en noir et blanc, et au-dessous le texte &quot;JustStreamIt&quot;" id="logo"></a>
-            <p> Vidéos à la demande</p>
+                <p> Vidéos à la demande</p>
         </div>
     </header>
     <main>
         <section>
 <!-- Best movie -->
 
-                <h2 id="Best_movie">Meilleur film</h2>
-                <div class="container">
+                <h2 class="category" >Meilleur film</h2>
+                <div id="Best_movie" class="container preloaded best">
                 </div>
         </section>
         <section>
-                <h2 id="Better_rated_movies">Films les mieux notés</h2>
-                <div class="container">
+                <h2 class="category" >Films les mieux notés</h2>
+                <div id="Better_rated_movies" class="container preloaded">
                 </div>
         </section>
 
         <section>
-                <h2 id="Action">Action</h2>
-                <div class="container">
+                <h2 class="category" >Action</h2>
+                <div id="Action" class="container preloaded">
                 </div>
         </section>
         <section>
-                <h2 id="Thriller">Thriller</h2>
-                <div class="container">                       
+                <h2 class="category">Thriller</h2>
+                <div id="Thriller" class="container preloaded">                       
                 </div>
         </section>
         <section>
-                <h2 id="Other">Autres catégories</h2>
+                <h2 class="category">Autres catégories</h2>
                 <form action="" method="get">
                         <p>
                                 <label for="Categories">Categories</label>
-                                <select name="Categories" id="Categories">
-                                        <option value="action">Action</option>
-                                        <option value="adult">Adulte</option>
-                                        <option value="adventure">Aventure</option>
-                                        <option value="animation">Animation</option>
-                                        <option value="Biography">Biographie</option>
-                                <!-- Genres are numerious, there must be a more efficient way to impletement all of them-->
+                                <select name="Categories" id="1">
+                                        
                                 </select>
                         </p>
 
-                </form>
-                <div class="container">
+                </form> 
+                <div id="Other1" class="container">
                 </div>
 
         </section>
         <section>
-                <div id="movieDetails" class="modal"></div>
+                <h2 class="category">Autres catégories</h2>
+                <form action="" method="get">
+                        <p>
+                                <label for="Categories">Categories</label>
+                                <select name="Categories" id="2">
+                                        
+                                </select>
+                        </p>
+
+                </form> 
+                <div id="Other2" class="container">
+                </div>
+
         </section>
+                <div id="movieDetails" class="modal">
+                        <div class="modal-content">
+                                <div class="modal-header">
+                                        <input id="closeModal" type="button" value="❌">
+                                </div>
+                                <div class="modal-body">
+                                </div>
+                        </div>
+                </div>
 
     </main>
 </body>
